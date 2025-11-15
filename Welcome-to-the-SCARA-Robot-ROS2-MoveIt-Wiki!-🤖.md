@@ -2,7 +2,7 @@ Welcome to the official wiki for the SCARA Robot ROS2 MoveIt project! This wiki 
 📚 Wiki Pages
 Getting Started
 
-    [Home](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki) - You are here!
+    [text](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Welcome-to-the-SCARA-Robot-ROS2-MoveIt-Wiki!-%F0%9F%A4%96) - You are here!
 
     [Quick Start Guide](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Quick-Start-Guide) - Get up and running in 10 minutes
 
