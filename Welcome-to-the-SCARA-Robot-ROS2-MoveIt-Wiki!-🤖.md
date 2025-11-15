@@ -4,39 +4,39 @@ Getting Started
 
     [text](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Welcome-to-the-SCARA-Robot-ROS2-MoveIt-Wiki!-%F0%9F%A4%96) - You are here!
 
-    [Quick Start Guide](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Quick-Start-Guide) - Get up and running in 10 minutes
+    [Quick Start Guide](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Quick-Start-Guide) - Get up and running in 10 minutes
 
-    [Installation](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Installation) - Complete installation instructions
+    [Installation](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Installation) - Complete installation instructions
 
 Tutorials
 
-    [MoveIt Setup Assistant Tutorial](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/MoveIt-Setup-Assistant-Tutorial) - Step-by-step guide to configuring MoveIt
+    [MoveIt Setup Assistant Tutorial](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/MoveIt-Setup-Assistant-Tutorial) - Step-by-step guide to configuring MoveIt
 
-    [Moving Your Robot](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Moving-Your-Robot) - How to control your SCARA robot
+    [Moving Your Robot](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Moving-Your-Robot) - How to control your SCARA robot
 
-    [RViz Configuration](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/RViz-Configuration) - Setting up RViz for optimal visualization
+    [RViz Configuration](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/RViz-Configuration) - Setting up RViz for optimal visualization
 
 Advanced Topics
 
-    [Controller Configuration](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Controller-Configuration) - Setting up ROS2 controllers
+    [Controller Configuration](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Controller-Configuration) - Setting up ROS2 controllers
 
-    [Motion Planning](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Motion-Planning) - Advanced planning techniques
+    [Motion Planning](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Motion-Planning) - Advanced planning techniques
 
-    [URDF Best Practices](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/URDF-Best-Practices) - Creating optimal robot descriptions
+    [URDF Best Practices](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/URDF-Best-Practices) - Creating optimal robot descriptions
 
 Troubleshooting
 
-    [Common Issues](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Common-Issues) - Solutions to frequent problems
+    [Common Issues](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Common-Issues) - Solutions to frequent problems
 
-    [Debugging Guide](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Debugging-Guide) - How to diagnose and fix issues
+    [Debugging Guide](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Debugging-Guide) - How to diagnose and fix issues
 
 🚀 Quick Links
 
-    [Repository](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit) - Main project repository
+    [Repository](https://github.com/ariegweomamerie/scara_robot_ros2_moveit) - Main project repository
 
-    [Issues](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/issues) - Report bugs or request features
+    [Issues](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/issues) - Report bugs or request features
 
-    [Releases](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/releases) - Download stable versions
+    [Releases](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/releases) - Download stable versions
 
 🎯 Project Overview
 
@@ -101,11 +101,11 @@ New to ROS2 or MoveIt2?
 
 Start with these pages:
 
-    [Quick Start Guide](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Quick-Start-Guide)
+    [Quick Start Guide](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Quick-Start-Guide)
 
-    [Installation](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/Installation)
+    [Installation](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/Installation)
 
-    [MoveIt Setup Assistant Tutorial](https://github.com/YOUR_USERNAME/scara_robot_ros2_moveit/wiki/MoveIt-Setup-Assistant-Tutorial)
+    [MoveIt Setup Assistant Tutorial](https://github.com/ariegweomamerie/scara_robot_ros2_moveit/wiki/MoveIt-Setup-Assistant-Tutorial)
 
 📈 Status
 
